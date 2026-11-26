@@ -1,0 +1,7 @@
+class car:
+    def __init__(self,max_speed, idk):
+        self.max_speed = max_speed
+        self.idk = idk
+kia_movment_insparers2026= car(236,19)
+print("kia_movment_insparers2026 max speed is:",kia_movment_insparers2026.max_speed)
+print("kia_movment_insparers2026:", kia_movment_insparers2026.idk)
